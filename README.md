@@ -42,7 +42,7 @@ It can assist in **clinical diagnostics, medical research, and edge AI deploymen
 ## 📱 QR Code (Project Access)
 Scan below to access the **LandingAI Stone-Cyst Detection project**:
 
-![QR Code](result/qrcode.png)
+![QR Code](result_qrcode.png)
 
 ---
 
