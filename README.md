@@ -35,14 +35,14 @@ It can assist in **clinical diagnostics, medical research, and edge AI deploymen
 ## 📊 Results
 
 ### ✅ Confusion Matrix
-![Confusion Matrix](results/confusion_matrix.png)
+![Confusion Matrix](results-confusion_matrix.png)
 
 ---
 
 ## 📱 QR Code (Project Access)
 Scan below to access the **LandingAI Stone-Cyst Detection project**:
 
-![QR Code](results/qr_code.png)
+![QR Code](results/qrcode.png)
 
 ---
 
